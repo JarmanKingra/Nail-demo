@@ -44,7 +44,7 @@ export default async function TherapyPage({ params }) {
       <main>
         <HomePage business={business}/>
         <Services/>
-        <About/>
+        <About business={business}/>
         <Testimonials/>
         <Gallery/>
         <BookNow/>

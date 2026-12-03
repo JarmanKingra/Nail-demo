@@ -221,7 +221,7 @@ export default function Footer({business}) {
 
         <div className={styles.copyrightText}>
           <span className={styles.copyrightLotus}>♧</span>
-          <p>© 2026 NailTech. All Rights Reserved.</p>
+          <p>© 2026 {business.name}. All Rights Reserved.</p>
         </div>
 
         <span></span>

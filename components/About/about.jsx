@@ -74,7 +74,7 @@ function Eyebrow({ children }) {
   );
 }
 
-export default function About() {
+export default function About({business}) {
   return (
     <section className={styles.about} id="about">
 
@@ -115,7 +115,7 @@ export default function About() {
             />
 
             <div className={styles.imageOverlay}>
-              <span>THE NAILTECH EXPERIENCE</span>
+              <span>OUR EXPERIENCE</span>
               <p>Beauty in every detail.</p>
             </div>
           </div>
@@ -143,7 +143,7 @@ export default function About() {
           <div className={styles.imageOverlay}>
             <span className={styles.overlayIcon}>✦</span>
             <div>
-              <p>THE NAILTECH EXPERIENCE</p>
+              <p>{business.name}</p>
               <span>Where beauty meets relaxation</span>
             </div>
           </div>
@@ -182,7 +182,7 @@ export default function About() {
         <div className={styles.features}>
 
           <div className={styles.featureHeading}>
-            <span>THE NAILTECH PROMISE</span>
+            <span>OUR PROMISE</span>
             <div />
           </div>
 
