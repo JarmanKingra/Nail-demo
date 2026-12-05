@@ -16,12 +16,12 @@ export const businesses = {
     city: "London, UK",
   },
 
-   "nailtechh": {
-    slug: "nailtechh",
-    name: "NailTechh",
-    phone: "+44 1234567890",
-    email: "nailtechh@gmail.com",
-    city: "London, UK",
+   "candyNails": {
+    slug: "CandyNails",
+    name: "CandyNails",
+    phone: "+44 7388 845089",
+    email: "candynailsbelfast2021@gmail.com",
+    city: "Belfast, UK",
   },
 
 };
