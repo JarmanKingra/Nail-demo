@@ -23,5 +23,33 @@ export const businesses = {
     email: "candynailsbelfast2021@gmail.com",
     city: "Belfast, UK",
   },
+  "KYZDESIGNZZ": {
+    slug: "KYZDESIGNZZ",
+    name: "KYZDESIGNZZ",
+    phone: "+44 0123456789",
+    email: "kyz@gmail.com",
+    city: "Belfast, UK",
+  },
+   "VeeNailz": {
+    slug: "VeeNailz",
+    name: "VeeNailz",
+    phone: "+44 0123456789",
+    email: "vee@gmail.com",
+    city: "Belfast, UK",
+  },
+  "SdNailedIt": {
+    slug: "SdNailedIt",
+    name: "SdNailedIt",
+    phone: "+44 0123456789",
+    email: "sd@gmail.com",
+    city: "Belfast, UK",
+  },
+  "partynails": {
+    slug: "partynails",
+    name: "Party Nails",
+    phone: "+44 0123456789",
+    email: "prtnls@gmail.com",
+    city: "Belfast, UK",
+  },
 
 };
