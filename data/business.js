@@ -51,5 +51,12 @@ export const businesses = {
     email: "prtnls@gmail.com",
     city: "Belfast, UK",
   },
+  "NailArt-MW": {
+    slug: "nailartmw",
+    name: "NailArt MW",
+    phone: "+44  7454453655",
+    email: "mw@gmail.com",
+    city: "Birmingham, UK",
+  },
 
 };
