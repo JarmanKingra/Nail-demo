@@ -58,5 +58,13 @@ export const businesses = {
     email: "mw@gmail.com",
     city: "Birmingham, UK",
   },
+  "aurora-nail-spa": {
+    slug: "Aurora Nails Spa",
+    name: "Aurora Nails Spa",
+    phone: "+1 907-971-1203",
+    email: "aurora@gmail.com",
+    city: "Birmingham, UK",
+  },
+  
 
 };
