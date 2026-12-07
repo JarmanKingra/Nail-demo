@@ -54,7 +54,7 @@ export const businesses = {
   "NailArt-MW": {
     slug: "nailartmw",
     name: "NailArt MW",
-    phone: "+44  7454453655",
+    phone: "+44 7454453655",
     email: "mw@gmail.com",
     city: "Birmingham, UK",
   },
