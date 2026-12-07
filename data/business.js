@@ -1,10 +1,10 @@
 
 export const commons = {
   seo: {
-    title: "Inner Calm Counseling | A softer place to begin",
-    description:
-      "Compassionate individual therapy for adults navigating anxiety, stress, relationships, life transitions, and feeling overwhelmed.",
-  },
+  title: "Nail Studio | Elevated nail care & custom nail art",
+  description:
+    "Modern nail studio specializing in BIAB, gel extensions, structured manicures, and custom nail art in a calm, clean setting.",
+},
 }
 
 export const businesses = {
